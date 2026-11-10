@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <group android:checkable="true">
+        <item
+            android:id="@+id/sort_none"
+            android:title="Без сортировки" />
+        <item
+            android:id="@+id/sort_name_asc"
+            android:title="По названию (А-Я)" />
+        <item
+            android:id="@+id/sort_name_desc"
+            android:title="По названию (Я-А)" />
+        <item
+            android:id="@+id/sort_qty_asc"
+            android:title="По количеству (по возрастанию)" />
+        <item
+            android:id="@+id/sort_qty_desc"
+            android:title="По количеству (по убыванию)" />
+    </group>
+</menu>

@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\layout_activity_product.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\layout\\activity_product.xml"
+    },
+    {
+        "merged": "com.example.arenaapp-merged_res-30:/layout_activity_main.xml.flat",
+        "source": "com.example.arenaapp-main-32:/layout/activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\menu_menu_sort.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\menu\\menu_sort.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\layout_activity_add_category.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\layout\\activity_add_category.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\menu_menu_main.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\menu\\menu_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\drawable_ic_filter.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\drawable\\ic_filter.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\drawable_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\drawable\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\drawable_ic_launcher2.png.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\drawable\\ic_launcher2.png"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\drawable_ic_launcher.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\drawable\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\layout_item_product.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\layout\\item_product.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\drawable_ic_sort.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\drawable\\ic_sort.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\layout_activity_login.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\layout\\activity_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-merged_res-30:\\layout_activity_add_product.xml.flat",
+        "source": "C:\\Users\\президент\\.gradle\\daemon\\8.0\\com.example.arenaapp-main-32:\\layout\\activity_add_product.xml"
+    }
+]
